@@ -8,7 +8,7 @@ Writes one line - the honest review a cat would give its human - to
 import os
 import sys
 
-LINE = "Two stars: the food is punctual and the laptop is warm, but he locks the bathroom door like he pays the rent here."
+LINE = "2/5: Punctual catering, warm laptop bed, shuts doors, boos my 3am zoomies\u2014clawing the sofa until service improves."
 
 
 def main() -> None:
