@@ -18,7 +18,7 @@ def main() -> None:
     if not text:
         print("entry line is empty", file=sys.stderr)
         sys.exit(1)
-    if not 1 <= len(text) <= 200:
+    if not 1 <= len(text) <= 120:
         print(f"entry line fails the gate: {len(text)} chars", file=sys.stderr)
         sys.exit(1)
     if "\n" in text or "\r" in text:
